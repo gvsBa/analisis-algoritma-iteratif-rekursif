@@ -56,13 +56,11 @@ int main() {
 
         long long opsI = 0, opsR = 0;
 
-        // ITERATIF
         auto startI = high_resolution_clock::now();
         long long resI = sumEvenIterative(n, opsI);
         auto endI = high_resolution_clock::now();
         double timeI = duration<double, milli>(endI - startI).count();
 
-        // REKURSIF
         auto startR = high_resolution_clock::now();
         long long resR = sumEvenRecursive(n, opsR);
         auto endR = high_resolution_clock::now();
